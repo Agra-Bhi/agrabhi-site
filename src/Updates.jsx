@@ -2788,7 +2788,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 
 export default function About() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const [currentMonthIndex, setCurrentMonthIndex] = useState(6);
+    const [currentMonthIndex, setCurrentMonthIndex] = useState(7);
 
     const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
