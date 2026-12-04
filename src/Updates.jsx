@@ -2095,26 +2095,12 @@ Note: Aiming directly for the target coordinates instead of the dummy points 20 
                    </p>
                    </div>
 
-                   <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
-                
-        
-                   <div className="w-[48%] aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
-                            <iframe
-                                className="w-full h-full"
-                                src="https://www.youtube.com/embed/ZNcoqUYqouU"
-                                title="November 30th, 2026 update"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                            ></iframe>
-                        </div>
-                        </div>  
-
 
     <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                   November 29th, 2026: Nathan and Landon decided to oven dry samples using their microwaves to save time (according to the ASTM D4643 standard).
+                   November 29th, 2026: Nathan and Landon decided they will instead dry samples using their microwaves to save time (according to the ASTM D4643 standard).
                    </p>
                    </div>
 
@@ -2755,7 +2741,18 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         name: "December",
         year: "2026",
         content: (
-            <div className="text-slate-500 italic pt-1">No updates yet.</div>
+            <div className="text-slate-500 pt-1">
+
+
+
+             <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                  November 30th - December 5th, 2026: Landon finished extending the treads and printed the final cover. Nathan finalized farm visit dates with Mr. Taylor (December 7th: rover driving and stability tests, December 11th: soil data collection).
+                  </p>
+                   </div>
+            </div>
         ),
     },
     {
