@@ -286,7 +286,7 @@ Additionally, when crops mature, farmers need to track growth and catch early si
       </p>
 
        <p>
-     Rovers can switch between the pre-planting and in-season modes by swapping their top assemblies.
+     Rovers can easily switch between the pre-planting and in-season modes by swapping their top assemblies (this is still a work in progress)
       </p>
   </div>
 </div>
@@ -355,7 +355,7 @@ Additionally, when crops mature, farmers need to track growth and catch early si
     Old Work
   </h2>
 
-  <p className="mt-3 mb-3 text-slate-400">This was a soil moisture drone project created in the 2025–2026 school year by Nathan Sharma, Landon Morrison, and Evan Quach. </p>
+  <p className="mt-3 mb-3 text-slate-400">This was our soil moisture drone project created in the 2025–2026 school year by Nathan Sharma, Landon Morrison, and Evan Quach. </p>
   {/* Hidden on small screens, shown on md and up */}
    <div className="mt-6 mb-6 mx-auto relative aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black w-full md:w-[70%]">
     <iframe
