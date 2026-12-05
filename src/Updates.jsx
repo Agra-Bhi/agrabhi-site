@@ -1794,7 +1794,7 @@ const MONTHS_DATA = [
         <p className="text-slate-400 leading-relaxed mb-4">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                   October 31st, 2026: Nathan assembled the soil monitoring parts on the treaded rover and tested penetration with the new design. He realized the sensor adapter needs to be reprinted with smaller sides and the lowered middle rectangle to hold the wire so it can move smoothly through the hole. For the November farm visit, we plan to have the rovers autonomously drive to waypoints, but we will manually control penetration in case the actuator gets stuck. To make everything autonomous later, we will use ultrasonic sensors under the rover to detect whether the actuator is lifting it. If it is, the sensors will signal to the actuator to stop penetrating. Next steps are designing a cover for all the exposed wires and boards and seeing how it drives with everything assembled (extended treads and penetration tower).
+                   October 31st, 2026: Nathan assembled the soil monitoring parts on the treaded rover and tested penetration with the new design. He realized the sensor adapter needs to be reprinted with smaller sides and the lowered middle rectangle to hold the wire so it can move smoothly through the hole. For the November farm visit, we plan to have the rovers autonomously drive to waypoints, but we will manually control penetration in case the actuator gets stuck. To make everything autonomous later, we will use ultrasonic sensors under the rover to detect whether the actuator is lifting it. If it is, the sensors will signal to the actuator to stop penetrating. (12/1/2026 update: we will use roll and pitch data from the ESP32 instead of ultrasonic sensors). Next steps are designing a cover for all the exposed wires and boards and seeing how it drives with everything assembled (extended treads and penetration tower).
 
 
 </p>
@@ -2759,7 +2759,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                  November 30th - December 5th, 2026: Landon finished extending the treads and printed the final cover and redesigned adapter and rods. Nathan finalized farm visit dates with Mr. Taylor (December 7th: rover driving and stability tests, December 11th: soil data collection).
+                  November 30th - December 5th, 2026: Landon finished extending the treads and printed the final cover and redesigned adapter and rods. Nathan finalized farm visit dates with Mr. Taylor (December 7th: rover driving and stability tests, December 11th: soil data).
                   </p>
                    </div>
 
