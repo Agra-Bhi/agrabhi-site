@@ -2752,6 +2752,32 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         year: "2026",
         content: (
             <div className="text-slate-500 pt-1">
+
+            <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 8th, 2026: Instead of a swarm of multiple rovers, we are thinking we should just create one giant rover for the same price ($3500-$4200). 
+                Superdroidrobots looks very promising, and we can easily ask for custom designs (like a cutout in the middle of the plate for the sensor), and they already use much more advanced rover control software than the ESP32 which can still connect to it easily.  
+                  </p>
+
+                  </div>   
+
+
+                    <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+            
+
+                 <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/1281.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    </div>   
   <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
 
   <p className="text-slate-400 leading-relaxed">
