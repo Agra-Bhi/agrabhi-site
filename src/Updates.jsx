@@ -2794,7 +2794,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                  November 30th - December 5th, 2026: Landon finished extending the treads, printed the final cover, and reprinted a stronger adapter and guiding rods. Nathan finalized farm visit dates with Mr. Taylor (December 7th: rover driving and stability tests, December 11th: soil data).
+                  November 30th - December 5th, 2026: Landon finished extending the treads, printed the final cover, and reprinted a stronger adapter and guiding rods. Nathan finalized farm visit dates with Mr. Taylor.
                   </p>
                    </div>
 
