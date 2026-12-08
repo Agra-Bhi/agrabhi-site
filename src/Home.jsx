@@ -138,21 +138,16 @@ export default function Home() {
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl -z-10"></div>
 
    {/* Header / Hero Section */}
-      <header className="relative pt-32 pb-2 sm:pb-8 px-6 text-center">
-        <h1 className="text-6xl md:text-7xl font-extrabold mb-2 sm:mb-4 tracking-tight text-white py-2 animate-pop-slow">
-          Agra<span className="text-emerald-400">Bhi</span>
-        </h1>
-        <h2 className="text-xl md:text-3xl font-medium tracking-tight text-slate-300 max-w-7xl mx-auto leading-tight animate-slide-slow">
-         Accurate, Low-Cost Soil & Crop Monitoring for Smarter Decisions.
-        </h2>
-      </header>
+   <header className="relative pt-32 pb-0 px-6 text-center">
+  <h1 className="text-6xl md:text-7xl font-extrabold mb-0 tracking-tight text-white leading-none animate-pop-slow">
+    Agra<span className="text-emerald-400">Bhi</span>
+  </h1>
+</header>
 
-<section className="relative z-10 px-4 py-1 mb-12 mt-8 sm:mt-3">
+<section className="relative z-10 px-4 pt-2 pb-1 mt-8">
   <div className="max-w-4xl mx-auto flex flex-col items-center justify-center">
-    
     {/* Medals Container */}
     <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-8 md:gap-12">
-      
       {/* Award 1 */}
       <div className="animate-slide-slow flex flex-row items-start sm:items-center text-left gap-3" style={{ animationDelay: '1s' }}>
         <img 
@@ -161,9 +156,6 @@ export default function Home() {
           className="h-10 w-auto shrink-0" 
         />
         <div className="pt-1 sm:pt-0">
-          <p className="text-[11px] sm:text-xs uppercase tracking-wider text-slate-400 font-semibold mb-0.5 sm:h-8 flex items-end">
-            Winner &amp; State Finalist
-          </p>
           <p className="text-sm font-medium text-slate-200">
             2026 Science &amp; Engineering Fair of Houston
           </p>
@@ -181,9 +173,6 @@ export default function Home() {
           className="h-10 w-auto shrink-0" 
         />
         <div className="pt-1 sm:pt-0">
-          <p className="text-[11px] sm:text-xs uppercase tracking-wider text-slate-400 font-semibold mb-0.5 sm:h-8 flex items-end">
-            Winner
-          </p>
           <p className="text-sm font-medium text-slate-200">
             2026 Texas Science &amp; Engineering Fair
           </p>
@@ -220,7 +209,7 @@ export default function Home() {
           </h2>
           <div className="text-base font-light text-slate-300 leading-relaxed">
             <p>
-     AgraBhi is a project by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide uncertain data, AgraBhi uses probes on swarms of rovers to generate detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
+     AgraBhi is a project created by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide uncertain data, AgraBhi uses probes on swarms of rovers to provide detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
      </p>
     
 
@@ -254,18 +243,18 @@ Additionally, when crops mature, farmers need to track growth and catch early si
 <div className="grid gap-6">
   <div>
     <h3 className="text-white font-bold mb-3 flex items-center gap-2">
-      Implementation on Farms
+      Farms
     </h3>
     <p className="text-slate-400 font-light text-sm leading-relaxed">
-     AgraBhi is being implemented in collaboration with the Texas A&M AgriLife Extension. Our soil moisture data help local farmers make better-informed planting decisions, and our cotton boll data provide AgriLife’s models with growth indicators, helping them better predict yield on their partner farms.
+     AgraBhi is being implemented in collaboration with the Texas A&M AgriLife Extension. Its soil moisture data help local farmers make better-informed planting decisions, and its cotton boll data provide AgriLife’s models with growth indicators, helping them better predict yield on their partner farms.
 </p>
   </div>
   <div>
     <h3 className="text-white font-bold flex items-center gap-2 mb-3">
-      Drone to Rovers
+      Changes from last year
     </h3>
     <p className="text-slate-400 font-light text-sm leading-relaxed">
-      An important limitation of our project last year was that the drone struggled to get through the crop canopy, and its blades could easily damage crops. To address this issue, we decided to switch our project to a swarm of rovers. Each rover costs ~$1500, supports two modes (pre-planting and in-season), and navigates the field autonomously.
+      An important limitation of our project last year was that the drone struggled to get through the crop canopy, and its blades could easily damage crops. To address this issue, we decided to switch it to a swarm of rovers. Each rover costs ~$1500, supports two modes (pre-planting and in-season), and navigates the field autonomously.
     </p>
   </div>
   <div>
@@ -275,9 +264,12 @@ Additionally, when crops mature, farmers need to track growth and catch early si
   </h3>
   
   <div className="space-y-3 text-slate-400 font-light text-sm leading-relaxed">
+       <p>
+     Rovers will be able to easily switch between the pre-planting and in-season modes by swapping their top assemblies for easier use.
+      </p>
     <p>
      
-      Pre-planting: Rovers use penetration towers and sensor probes to adaptively sample soil moisture and temperature. 
+      Pre-planting: Rovers use penetration towers and sensor probes to sample soil moisture and temperature. 
     </p>
 
     <p>
@@ -285,13 +277,11 @@ Additionally, when crops mature, farmers need to track growth and catch early si
       In-Season: Robotic arms with Arducams are mounted on the rovers. As they drive through the field, the arms turn to capture and stitch high-definition panoramic images, then feed them to our YOLO model to detect disease and count cotton bolls.
       </p>
 
-       <p>
-     Rovers can easily switch between the pre-planting and in-season modes by swapping their top assemblies (this is still a work in progress)
-      </p>
+  
   </div>
 </div>
 
-<div className="flex flex-col md:flex-row gap-6 items-stretch w-full mb-4 mt-10">
+<div className="flex flex-col md:flex-row gap-6 items-stretch w-full mt-10">
   
   {/* Image Figure 1 */}
   <figure className="flex flex-col flex-1">
@@ -302,9 +292,7 @@ Additionally, when crops mature, farmers need to track growth and catch early si
         className="w-full h-full object-contain"
       />
     </div>
-    <figcaption className="mt-4 text-xs text-center leading-relaxed text-slate-400"> 
-      Pre-planting, measures soil moisture across field
-    </figcaption>
+   
   </figure>
 
   {/* Image Figure 2 */}
@@ -316,9 +304,6 @@ Additionally, when crops mature, farmers need to track growth and catch early si
         className="w-full h-full object-contain"
       />
     </div>
-    <figcaption className="mt-4 text-xs text-center leading-relaxed text-slate-400"> 
-  In-season, uses arm with camera to analyze crops
-    </figcaption>
   </figure>
    <figure className="flex flex-col flex-1">
     <div className="w-full aspect-video overflow-hidden">
@@ -328,9 +313,6 @@ Additionally, when crops mature, farmers need to track growth and catch early si
         className="w-full h-full object-contain"
       />
     </div>
-    <figcaption className="mt-4 text-xs text-center leading-relaxed text-slate-400"> 
-  Nathan, Landon, and Mr. Taylor with prototypes
-    </figcaption>
   </figure>
 
  
@@ -355,7 +337,6 @@ Additionally, when crops mature, farmers need to track growth and catch early si
     Old Work
   </h2>
 
-  <p className="mt-3 mb-3 text-slate-400">This was our soil moisture drone project created in the 2025–2026 school year by Nathan Sharma, Landon Morrison, and Evan Quach. </p>
   {/* Hidden on small screens, shown on md and up */}
    <div className="mt-6 mb-6 mx-auto relative aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black w-full md:w-[70%]">
     <iframe

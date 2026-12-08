@@ -1634,7 +1634,7 @@ const MONTHS_DATA = [
                 </div>
  <p className="text-slate-400 leading-relaxed mb-4">
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                    September 19th, 2026: Second farm visit of the month. Nathan prepared a box holding the Raspberry Pi, Arduino, SparkFun GPS, and radio module. Nathan and Landon walked around the field with this box to collect GPS and moisture data, which was then sent back to the laptop over the radio. However, it was extremely hot, and by mid-afternoon we could only collect 5-10 points. Nathan also didn't prepare a map to tell us exactly where to sample, so we scrapped the visit for next week.
+                    September 19th, 2026: Second farm visit of the month. Nathan prepared a box holding the Raspberry Pi, Arduino, SparkFun GPS, and radio module. We walked around the field with this box to collect GPS and moisture data, which was then sent back to the laptop over the radio. However, it was extremely hot, and by mid-afternoon we could only collect 5-10 points. Nathan also didn't prepare a map to tell us exactly where to sample, so we scrapped the visit for next week.
                     </p>
                       <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
                
@@ -2100,7 +2100,7 @@ Note: Aiming directly for the target coordinates instead of the dummy points 20 
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                   November 29th, 2026: Nathan and Landon decided they will instead dry samples using their microwaves to save time (according to the ASTM D4643 standard).
+                   November 29th, 2026: We decided to instead dry samples using our microwaves to save time (according to the ASTM D4643 standard).
                    </p>
                    </div>
 
@@ -2752,10 +2752,19 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         year: "2026",
         content: (
             <div className="text-slate-500 pt-1">
+  <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
 
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 7th, 2026: We went to the farm to test the rover's mechanics. It wasn't able to drive well on the terrain, mud would often get stuck between the treads and plate, and it needs significantly more clearance to drive over the leftover crops. We underestimated the stickiness of the soil and how that would affect driving. We're going to find a stronger chassis kit while keeping the rest of the hardware pretty much the same as it is now (i.e. the penetration mechanism, pi, arduino, and autonomous navigation code still work, we just need better hardware for it to drive on a field).
+             
+                  </p>
 
+                  </div>
 
              <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
