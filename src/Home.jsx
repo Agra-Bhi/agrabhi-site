@@ -209,7 +209,7 @@ export default function Home() {
           </h2>
           <div className="text-base font-light text-slate-300 leading-relaxed">
             <p>
-     AgraBhi is a project created by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide uncertain data, AgraBhi uses probes on swarms of rovers to provide detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
+     AgraBhi is a project created by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide uncertain data, AgraBhi uses probes on rovers to provide detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
      </p>
     
 
@@ -254,7 +254,7 @@ Additionally, when crops mature, farmers need to track growth and catch early si
       Changes from last year
     </h3>
     <p className="text-slate-400 font-light text-sm leading-relaxed">
-      An important limitation of our project last year was that the drone struggled to get through the crop canopy, and its blades could easily damage crops. To address this issue, we decided to switch it to a swarm of rovers. Each rover costs ~$1500, supports two modes (pre-planting and in-season), and navigates the field autonomously.
+      An important limitation of our project last year was that the drone struggled to get through the crop canopy, and its blades could easily damage crops. To address this issue, we decided to switch it to rovers. Each rover costs ~$1500, supports two modes (pre-planting and in-season), and navigates the field autonomously.
     </p>
   </div>
   <div>
