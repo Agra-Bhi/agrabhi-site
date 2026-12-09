@@ -313,6 +313,7 @@ Additionally, when crops mature, farmers need to track growth and catch early si
         className="w-full h-full object-contain"
       />
     </div>
+    <figcaption className="mt-4 text-xs text-center leading-relaxed text-slate-400">Nathan, Landon, and Mr. Taylor with early prototypes</figcaption>
   </figure>
 
  
