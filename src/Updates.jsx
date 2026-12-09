@@ -2758,8 +2758,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 8th, 2026: Instead of a swarm of multiple rovers, we are thinking we should just create one giant rover for the same price ($3500-$4200). 
-                Superdroidrobots looks very promising, and we can easily ask for custom designs (like a cutout in the middle of the plate for the sensor), and they already use much more advanced rover control software than the ESP32 which can still connect to it easily.  
+                December 8th, 2026: We're looking into Superdroidrobots to replace the Waveshare rover hardware so it can drive better on the field.
                   </p>
 
                   </div>   
