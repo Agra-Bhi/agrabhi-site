@@ -254,7 +254,7 @@
     </div>
     <div class="map-wrap">
       <canvas id="mapCanvas"></canvas>
-      <div class="hover-bar" id="hoverBar">Move mouse over field or click to pin a GPS coordinate</div>
+      <div class="hover-bar" id="hoverBar">Move mouse over the field/tap screen</div>
     </div>
     <div class="map-footer">
       <div class="legend-wrap">
@@ -446,7 +446,6 @@ const LAYERS = {
 };
 
 let activeLayer = "m_bed";
-let pinned = null;
 
 function rampCss(ramp) {
   return "linear-gradient(to right, " + ramp.map(c => `rgb(${c[0]},${c[1]},${c[2]})`).join(", ") + ")";
@@ -709,45 +708,11 @@ function drawMap() {
     }
   }
 
-  // Draw pinned query crosshair
-  if (pinned) {
-    const [px, py] = llToPx(pinned.lon, pinned.lat);
-    ctx.strokeStyle = "rgba(13, 17, 23, 0.8)";
-    ctx.lineWidth = 4.2;
-    ctx.beginPath(); ctx.arc(px, py, 9, 0, Math.PI * 2); ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(px - 14, py); ctx.lineTo(px + 14, py);
-    ctx.moveTo(px, py - 14); ctx.lineTo(px, py + 14);
-    ctx.stroke();
-
-    ctx.strokeStyle = "#DC2626";
-    ctx.lineWidth = 2.2;
-    ctx.beginPath(); ctx.arc(px, py, 9, 0, Math.PI * 2); ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(px - 14, py); ctx.lineTo(px + 14, py);
-    ctx.moveTo(px, py - 14); ctx.lineTo(px, py + 14);
-    ctx.stroke();
-    ctx.fillStyle = "#DC2626";
-    ctx.beginPath(); ctx.arc(px, py, 3.2, 0, Math.PI * 2); ctx.fill();
-  }
-
   // Update colorbar legend
   document.getElementById("legTitle").textContent = lay.label;
   document.getElementById("legMin").textContent = vmin.toFixed(1);
   document.getElementById("legMax").textContent = vmax.toFixed(1);
   document.getElementById("legBar").style.background = rampCss(lay.ramp);
-}
-
-function pinPoint(lon, lat) {
-  pinned = { lon, lat };
-  const res = queryPoint(lon, lat);
-  const hb = document.getElementById("hoverBar");
-  if (res.inside) {
-    hb.textContent = `Pinned: lat ${lat.toFixed(6)}, lon ${lon.toFixed(6)} | Bed: ${res.m_bed.toFixed(1)}% VWC, ${res.t_bed.toFixed(1)}\u00B0C | Furrow: ${res.m_fur.toFixed(1)}% VWC, ${res.t_fur.toFixed(1)}\u00B0C`;
-  } else {
-    hb.textContent = `Pinned: lat ${lat.toFixed(6)}, lon ${lon.toFixed(6)} (outside field)`;
-  }
-  drawMap();
 }
 
 // Mouse interactions
@@ -761,12 +726,6 @@ canvas.addEventListener("mousemove", e => {
   } else {
     hb.textContent = `lat ${lat.toFixed(6)}, lon ${lon.toFixed(6)} (outside field)`;
   }
-});
-
-canvas.addEventListener("click", e => {
-  const r = canvas.getBoundingClientRect();
-  const [lon, lat] = pxToLl(e.clientX - r.left, e.clientY - r.top);
-  pinPoint(lon, lat);
 });
 
 // Layer tabs
