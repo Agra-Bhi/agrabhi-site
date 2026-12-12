@@ -2762,13 +2762,14 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                 
 </div>
 <div className="mt-1 mb-4">
-<button
-    type="button"
-    onClick={() => window.open("/december-map.html", "_blank", "noopener,noreferrer")}
-    className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium cursor-pointer"
-  >
-    View maps
-  </button>
+<a
+  href="/december-map.html"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium"
+>
+  View maps
+</a>
   </div>
 
             <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
