@@ -157,7 +157,7 @@ export default function PrivacyPolicy() {
         Nathan Sharma
       </h2>
       <p className="text-slate-400 leading-relaxed">
-       Hi, I'm Nathan. I am the founder and lead of AgraBhi, a project helping farmers better manage their crops with accessible and accurate data. I am a junior at Cinco Ranch High School and love music, science, and math. In my free time, I enjoy running, playing the cello, and spending time with my family.
+       Hi, I'm Nathan. I am the founder of AgraBhi, a project helping farmers better manage their crops with accessible and accurate data. I am a junior at Cinco Ranch High School and love music, science, and math. In my free time, I enjoy running, playing the cello, and spending time with my family.
        </p>
      <div className="flex items-center gap-3 pt-1 mt-2">
     <a 
