@@ -1,0 +1,1 @@
+import{c as e,i as t,s as n,t as r,u as i}from"./jsx-runtime-BtKkN5hB.js";import{t as a}from"./DataHub-t9Ee4ZU8.js";var o=i(e(),1),s=i(n(),1),c=r();s.createRoot(document.getElementById(`root`)).render((0,c.jsx)(o.StrictMode,{children:(0,c.jsx)(t,{basename:`/`,children:(0,c.jsx)(a,{})})}));
