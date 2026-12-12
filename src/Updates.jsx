@@ -2753,13 +2753,35 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         content: (
             <div className="text-slate-500 pt-1">
 
+ <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar">
+<p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 12th, 2026: Finished December Farm Visit with the moisture rover! Heatmaps are looking good, preliminary results show a LOOCV RMSE of 2.79% and r^2 = 0.589 for the moisture map using regression kriging with bed status as a covariate (i.e., whether a point is a bed or a furrow). However, temperature seemed to be pretty much the same across the field (after adjusting for changes throughout the day). Nathan will oven dry samples for ground truth comparisons this weekend.
+                </p>
+                
+</div>
+<div className="mt-1 mb-4">
+<button
+    type="button"
+    onClick={() => window.open("/december-map.html", "_blank", "noopener,noreferrer")}
+    className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium cursor-pointer"
+  >
+    View maps
+  </button>
+  </div>
+
             <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
 
+
+
+                
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
                 December 8th, 2026: We're looking into Superdroidrobots to replace the Waveshare rover hardware so it can drive better on the field.
                   </p>
+
 
                   </div>   
 
