@@ -2763,7 +2763,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 </div>
 <div className="mt-1 mb-4">
 <a
-  href="/december-map.html"
+  href="/decvisit.html"
   target="_blank"
   rel="noopener noreferrer"
   className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium"
