@@ -2781,7 +2781,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 13th - 14th, 2026: Ground truth samples were oven dried to validate the models.
+                December 13th - 14th, 2026: Ground truth samples were dried to validate the models.
                 </p>
                 
 </div>
