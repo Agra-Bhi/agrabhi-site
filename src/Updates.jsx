@@ -2756,39 +2756,105 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 
 
                 
+    <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
+
+
+                
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 15th, 2026: Finished getting results from oven drying, and full paper sent for publication in ECPA proceedings. <span> </span><a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="/paperv64.pdf"
+                            className="underline hover:text-emerald-300 text-emerald-400"
+                        >
+                            View paper.
+                        </a></p>
+
+
+                  </div> 
+
+
  <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar">
 <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 15th, 2026: Paper sent for publishing in conference proceedings.
+                December 13th - 14th, 2026: Ground truth samples were oven dried to validate the models.
+                </p>
+                
+</div>
+
+<div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar mt-4">
+            
+
+                 <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12123.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12121.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12122.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12123.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12124.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                    </div>  
+
+ <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar">
+<p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 12th, 2026: Heatmaps are looking good, preliminary results show a LOOCV RMSE of 2.79% and r^2 = 0.589 for the moisture map using regression kriging with bed status as a covariate (i.e., whether a point is a bed or a furrow). However, temperature seemed to be pretty much the same across the field (after adjusting for changes throughout the day). Nathan will oven dry samples for ground truth comparisons this weekend. <span> </span>
+             <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="/map1211visit.html"
+                            className="underline hover:text-emerald-300 text-emerald-400"
+                        >
+                            View heatmaps.
+                        </a>
                 </p>
                 
 </div>
 
 
-
-
-
- <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar">
-<p className="text-slate-400 leading-relaxed">
-                    
-                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 12th, 2026: Heatmaps are looking good, preliminary results show a LOOCV RMSE of 2.79% and r^2 = 0.589 for the moisture map using regression kriging with bed status as a covariate (i.e., whether a point is a bed or a furrow). However, temperature seemed to be pretty much the same across the field (after adjusting for changes throughout the day). Nathan will oven dry samples for ground truth comparisons this weekend.
-                </p>
-                
-</div>
-<div className="mt-1 mb-4">
-<a
-  href="/decvisit.html"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium"
->
-  View maps
-</a>
-  </div>
-
-            <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+            <div className="flex gap-4 mt-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
 
 
 
