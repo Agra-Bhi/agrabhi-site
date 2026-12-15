@@ -2819,15 +2819,6 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                     <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
                         <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
                             <img
-                                src="/12123.png"
-                                alt="August progress 1"
-                                className="w-full h-full object-contain pointer-events-none"
-                            />
-                        </div>
-                    </div>
-                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
-                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
-                            <img
                                 src="/12124.png"
                                 alt="August progress 1"
                                 className="w-full h-full object-contain pointer-events-none"
