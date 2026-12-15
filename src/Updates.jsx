@@ -2760,14 +2760,14 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 15th, 2026: Paper sent for publishing!
+                December 15th, 2026: Paper sent for publishing in conference proceedings!
                 </p>
                 
 </div>
 
 <div className="mt-1 mb-4">
 <a
-  href="/paper1215.pdf"
+  href="/01215.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="inline-flex items-center gap-1 ml-1 text-emerald-400 hover:text-emerald-300 underline underline-offset-4 font-medium"
