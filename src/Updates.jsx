@@ -874,20 +874,7 @@ const MONTHS_DATA = [
 
                 <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
                     {/* Embedded YouTube Video */}
-                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
-                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
-                            <iframe
-                                className="w-full h-full"
-                                src="https://www.youtube.com/embed/wvQsMUUPDuo"
-                                title="August 31st, 2026 update"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                            ></iframe>
-                        </div>
-                        <p className="mt-2 text-xs text-slate-400 text-center">
-                            Nathan explaining his GPS achieving RTK fix
-                        </p>
-                    </div>
+           
 
                     {/* Image 1 */}
                     <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
