@@ -2746,7 +2746,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 21st, 2026: Redesigned the bottom plate to mount on the new chassis. 
+                December 21st, 2026: Redesigned the bottom plate to mount on the new chassis and app was published to Apple app store. 
                 </p>
                      </div>  
 
@@ -2763,7 +2763,18 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                         </div>
                     </div>
                     
-                     <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+
+
+                      <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                            <img
+                                src="/12213.png"
+                                alt="August progress 1"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                        </div>
+                    </div>
+                                         <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
                          <figure>
                         <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
                           
