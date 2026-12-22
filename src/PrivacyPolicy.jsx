@@ -148,10 +148,10 @@ export default function PrivacyPolicy() {
             Privacy Policy
           </h1>
           <p className="text-sm text-slate-400 mt-2">
-            Effective Date: November 26, 2026
+            Last updated November 26, 2026
           </p>
           <p className="text-slate-300 leading-relaxed mt-4">
-            <strong className="text-white">AgraBhi</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;,
+            AgraBhi (&ldquo;we&rdquo;, &ldquo;our&rdquo;,
             or &ldquo;the app&rdquo;) is a mobile controller application for agricultural research
             rovers. We respect your privacy and are committed to transparency about how the app
             handles data.
@@ -163,7 +163,7 @@ export default function PrivacyPolicy() {
             1. Data We Do Not Collect
           </h2>
           <p className="text-slate-400 leading-relaxed">
-            AgraBhi does <strong className="text-slate-200">not</strong> collect, sell, rent, or
+            AgraBhi does not collect, sell, rent, or
             share personal information with third parties, advertisers, or analytics providers. The
             app contains no third-party advertising SDKs or behavioral tracking tools.
           </p>
@@ -175,16 +175,16 @@ export default function PrivacyPolicy() {
           </h2>
           <p className="text-slate-400 leading-relaxed">
             To operate, AgraBhi stores the following data{" "}
-            <strong className="text-slate-200">only on your iPhone/iPad</strong>:
+            only on your iPhone/iPad:
           </p>
           <ul className="list-disc list-inside text-slate-400 leading-relaxed space-y-1.5 pl-2">
             <li>
-              <strong className="text-slate-200">Connection Settings:</strong> Your selected
+              Connection Settings: Your selected
               connection mode (Cloud Relay or Direct Wi-Fi), server URL/IP address, Rover ID, and
               passcode are saved locally on your device so you do not have to re-enter them.
             </li>
             <li>
-              <strong className="text-slate-200">CSV Field Logs:</strong> When you log soil samples
+              CSV Field Logs: When you log soil samples
               or stability runs, AgraBhi saves CSV files (containing rover GPS coordinates,
               altitude, fix quality, mound status, soil moisture, soil temperature, and IMU
               roll/pitch/yaw telemetry) locally in the app&rsquo;s storage until you share or delete
@@ -200,8 +200,7 @@ export default function PrivacyPolicy() {
           <p className="text-slate-400 leading-relaxed">
             AgraBhi transmits control commands and receives rover telemetry (GPS coordinates, soil
             sensor readings, battery voltage, and IMU data) over WebSocket connections solely to the
-            Direct Wi-Fi rover address or Cloud Relay server that{" "}
-            <strong className="text-slate-200">you</strong> configure. Any data transmitted through
+            Direct Wi-Fi rover address or Cloud Relay server that you configure. Any data transmitted through
             a relay server is routed only between your device and your paired rover.
           </p>
         </section>
@@ -212,13 +211,13 @@ export default function PrivacyPolicy() {
           </h2>
           <ul className="list-disc list-inside text-slate-400 leading-relaxed space-y-1.5 pl-2">
             <li>
-              <strong className="text-slate-200">Local Network (iOS):</strong> Used only when you
-              choose <strong className="text-slate-200">Direct Wi-Fi</strong> mode to communicate
+              Local Network (iOS): Used only when you
+              choose Direct Wi-Fi mode to communicate
               with a rover on the same local Wi-Fi network.
             </li>
             <li>
-              <strong className="text-slate-200">File Sharing:</strong> Used only when you
-              explicitly tap <strong className="text-slate-200">Share</strong> to export a CSV log
+              File Sharing: Used only when you
+              explicitly tap Share to export a CSV log
               file via AirDrop, email, or the Files app.
             </li>
           </ul>
@@ -230,7 +229,7 @@ export default function PrivacyPolicy() {
           </h2>
           <p className="text-slate-400 leading-relaxed">
             You can delete saved CSV logs directly inside the app&rsquo;s{" "}
-            <strong className="text-slate-200">CSV Files</strong> tab at any time, or delete all
+            CSV Files tab at any time, or delete all
             locally stored app data by uninstalling AgraBhi from your device.
           </p>
         </section>
@@ -260,7 +259,7 @@ export default function PrivacyPolicy() {
             8. Contact Us
           </h2>
           <p className="text-slate-400 leading-relaxed">
-            If you have questions about this Privacy Policy, contact us at nathansharma007@gmail.com or morrisonlandon51@gmail.com.
+            If you have questions about our Privacy Policy, contact us at nathansharma007@gmail.com or morrisonlandon51@gmail.com.
           </p>
         </section>
       </main>
