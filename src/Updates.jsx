@@ -2745,7 +2745,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 26th, 2026: Nathan finished designing the mounts for the rover components. We now have a full CAD model of the finished rover.
+                December 26th, 2026: Nathan finished designing the mounts for the rover components, and we now have a full CAD model of the finished rover.
                 </p>
                      </div>  
 
