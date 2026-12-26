@@ -2740,6 +2740,52 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         content: (
             <div className="text-slate-500 pt-1">
 
+
+<div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 25th, 2026: Nathan laid out every single component that will be on the rover in CAD with their exact dimensions so that he can design mounts for holding everything before the parts arrive. Landon is finishing printing a 1:1 replica of the chassis to test on the farm this Sunday to make sure the rover is big enough to drive stably in the field. 
+                </p>
+                     </div>  
+
+  <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+            
+
+                                         <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                         <figure>
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                          
+                            <img
+                                src="/12251.png"
+                                alt="Locked in"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                             
+                        </div>
+                        </figure>
+                            
+                    </div>
+
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                         <figure>
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                          
+                            <img
+                                src="/12252.png"
+                                alt="Locked in"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                             
+                        </div>
+                        </figure>
+                            
+                    </div>
+                    
+                   
+                    </div> 
+
   <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
 
   <p className="text-slate-400 leading-relaxed">
