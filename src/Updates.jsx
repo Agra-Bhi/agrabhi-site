@@ -2745,6 +2745,38 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                December 27th, 2026: Minor updates to CAD and finalized all screws and nuts for mounting the components.
+                </p>
+                     </div>  
+
+ <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+            
+
+                                         <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                         <figure>
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                          
+                            <img
+                                src="/12271.png"
+                                alt="Locked in"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                             
+                        </div>
+                        </figure>
+                            
+                    </div>
+
+                   
+                    
+                   
+                    </div> 
+
+<div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
                 December 26th, 2026: Nathan finished designing the mounts for the rover components, and we now have a full CAD model of the finished rover.
                 </p>
                      </div>  
