@@ -2745,10 +2745,10 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
   <p className="text-slate-400 leading-relaxed">
                     
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
-                December 31st, 2026: Simplified the wiring a lot (no motor drivers or fuse block needed anymore).
+                December 31st, 2026: Simplified the wiring a lot (no motor drivers or fuse block needed anymore), and cadded screw holes for the switch and new motor controller.
                 </p>
                      </div> 
- <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+  <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
             
 
                                          <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
@@ -2766,7 +2766,34 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                             
                     </div>
 
-                   
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                         <figure>
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                          
+                            <img
+                                src="/12312.png"
+                                alt="Locked in"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                             
+                        </div>
+                        </figure>
+                            
+                    </div>
+                    <div className="flex-[0_0_85%] sm:flex-[0_0_48%] min-w-0 snap-start flex flex-col">
+                         <figure>
+                        <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
+                          
+                            <img
+                                src="/12313.png"
+                                alt="Locked in"
+                                className="w-full h-full object-contain pointer-events-none"
+                            />
+                             
+                        </div>
+                        </figure>
+                            
+                    </div>
                     
                    
                     </div> 
@@ -3337,7 +3364,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 
 export default function About() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const [currentMonthIndex, setCurrentMonthIndex] = useState(7);
+    const [currentMonthIndex, setCurrentMonthIndex] = useState(8);
 
     const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
