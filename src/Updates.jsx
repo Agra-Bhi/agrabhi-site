@@ -2771,7 +2771,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                         <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
                           
                             <img
-                                src="/12312.png"
+                                src="/123121.png"
                                 alt="Locked in"
                                 className="w-full h-full object-contain pointer-events-none"
                             />
@@ -2785,7 +2785,7 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
                         <div className="w-full aspect-video rounded-lg overflow-hidden bg-slate-900 border border-slate-800">
                           
                             <img
-                                src="/12313.png"
+                                src="/123131.png"
                                 alt="Locked in"
                                 className="w-full h-full object-contain pointer-events-none"
                             />
