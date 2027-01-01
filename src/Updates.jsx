@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useLayoutEffect, useRef } from "react";
 import { InlineMath, BlockMath } from 'react-katex';
 import 'katex/dist/katex.min.css';
 import { Link } from "react-router-dom";
@@ -3364,23 +3364,113 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
 
 export default function About() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const [currentMonthIndex, setCurrentMonthIndex] = useState(8);
+    const [selectedYear, setSelectedYear] = useState("2027");
+    const [currentMonthIndex, setCurrentMonthIndex] = useState(0);
+
+    const mainRef = useRef(null);
+    const shouldScrollToBottomRef = useRef(false);
 
     const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
+    // Unique years in order (["2026", "2027"]) and months for the active year only
+    const years = [...new Set(MONTHS_DATA.map((month) => month.year))];
+    const yearMonths = MONTHS_DATA.filter((month) => month.year === selectedYear);
+
+    const currentYearIndex = years.indexOf(selectedYear);
+    const prevYear = currentYearIndex > 0 ? years[currentYearIndex - 1] : null;
+    const nextYear =
+        currentYearIndex < years.length - 1 ? years[currentYearIndex + 1] : null;
+
+    useLayoutEffect(() => {
+        if (!shouldScrollToBottomRef.current) return;
+        shouldScrollToBottomRef.current = false;
+
+        const scrollToBottom = () => {
+            window.scrollTo({
+                top: document.documentElement.scrollHeight,
+                behavior: "instant",
+            });
+        };
+
+        scrollToBottom();
+
+        const el = mainRef.current;
+        if (!el) return;
+
+        let lastScrollHeight = document.documentElement.scrollHeight;
+
+        const stopPinning = () => {
+            clearTimeout(timeoutId);
+            observer.disconnect();
+            window.removeEventListener("wheel", stopPinning);
+            window.removeEventListener("touchstart", stopPinning);
+            window.removeEventListener("keydown", stopPinning);
+        };
+
+        const observer = new ResizeObserver(() => {
+            const distanceFromBottom =
+                lastScrollHeight - (window.scrollY + window.innerHeight);
+
+            if (distanceFromBottom > 50) {
+                stopPinning();
+                return;
+            }
+
+            scrollToBottom();
+            lastScrollHeight = document.documentElement.scrollHeight;
+        });
+
+        const timeoutId = setTimeout(stopPinning, 3000);
+        observer.observe(el);
+        window.addEventListener("wheel", stopPinning, { passive: true });
+        window.addEventListener("touchstart", stopPinning, { passive: true });
+        window.addEventListener("keydown", stopPinning);
+
+        return stopPinning;
+    }, [currentMonthIndex, selectedYear]);
+
+    const handleSelectMonth = (idx) => {
+        if (idx !== currentMonthIndex) {
+            shouldScrollToBottomRef.current = true;
+            setCurrentMonthIndex(idx);
+        }
+    };
+
     const handlePrev = () => {
         if (currentMonthIndex > 0) {
+            shouldScrollToBottomRef.current = true;
             setCurrentMonthIndex(currentMonthIndex - 1);
         }
     };
 
     const handleNext = () => {
-        if (currentMonthIndex < MONTHS_DATA.length - 1) {
+        if (currentMonthIndex < yearMonths.length - 1) {
+            shouldScrollToBottomRef.current = true;
             setCurrentMonthIndex(currentMonthIndex + 1);
         }
     };
 
-    const activeMonth = MONTHS_DATA[currentMonthIndex];
+    const handlePrevYear = () => {
+        if (prevYear) {
+            const prevYearMonths = MONTHS_DATA.filter(
+                (month) => month.year === prevYear
+            );
+            shouldScrollToBottomRef.current = true;
+            setSelectedYear(prevYear);
+            // Opens on the last month of 2026 (December). Change to 0 to open on May 2026 instead.
+            setCurrentMonthIndex(prevYearMonths.length - 1);
+        }
+    };
+
+    const handleNextYear = () => {
+        if (nextYear) {
+            shouldScrollToBottomRef.current = true;
+            setSelectedYear(nextYear);
+            setCurrentMonthIndex(0); // Opens on the first month of 2027 (January)
+        }
+    };
+
+    const activeMonth = yearMonths[currentMonthIndex];
 
     return (
         <div className="min-h-screen bg-[#0D1117] text-[#E2E8F0] font-sans overflow-x-hidden flex flex-col justify-between">
@@ -3570,7 +3660,7 @@ export default function About() {
                     )}
                 </nav>
                 {/* Main Content Area */}
-                <main className="pt-24 px-6 max-w-6xl w-full mx-auto flex-1 flex flex-col">
+                <main ref={mainRef} className="pt-24 px-6 max-w-6xl w-full mx-auto flex-1 flex flex-col">
                     {/* Content block grows dynamically to fill space */}
                     <div className="flex-1 flex flex-col">
                         {/* Header Title Section for Active Month */}
@@ -3587,86 +3677,131 @@ export default function About() {
                     </div>
 
                     {/* Tight Controls Section - Spacing variables match your original exact settings */}
-                    <div className="flex flex-col items-center justify-center border-t border-slate-800/60 shrink-0 py-3 gap-1">
-                        <div className="flex items-center gap-6 max-w-full justify-center">
-                            {/* Previous Arrow Button */}
-                            <button
-                                onClick={handlePrev}
-                                disabled={currentMonthIndex === 0}
-                                className={`flex items-center justify-center p-2 rounded-full border transition-all shrink-0 ${
-                                    currentMonthIndex === 0
-                                        ? "border-slate-800 text-slate-600 cursor-not-allowed"
-                                        : "border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-emerald-400"
-                                }`}
-                                aria-label="Previous Month"
-                            >
-                                <svg
-                                    className="w-5 h-5"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    viewBox="0 0 24 24"
-                                >
-                                    <path
-                                        strokeLinecap="round"
-                                        strokeLinejoin="round"
-                                        strokeWidth="2.5"
-                                        d="M15 19l-7-7 7-7"
-                                    />
-                                </svg>
-                            </button>
+                   {/* Tight Controls Section */}
+<div className="flex flex-col items-center justify-center border-t border-slate-800/60 shrink-0 py-3 gap-1">
+    <div className="flex items-center gap-2.5 sm:gap-5 max-w-full justify-center">
+        {/* Separate Previous Year Arrow (only shown when viewing 2027) */}
+        {prevYear && (
+            <button
+                onClick={handlePrevYear}
+                className="flex items-center gap-1 px-2.5 py-2 rounded-full border border-slate-700 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-all shrink-0"
+                aria-label={`View ${prevYear} updates`}
+            >
+                <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2.5"
+                        d="M11 19l-7-7 7-7m8 14l-7-7 7-7"
+                    />
+                </svg>
+                <span>{prevYear}</span>
+            </button>
+        )}
 
-                            {/* Pagination Dots - Constrained to prevent device window blowout */}
-                            <div className="flex items-center gap-2.5 max-w-[145px] xs:max-w-[200px] sm:max-w-md overflow-x-auto py-1 px-2 no-scrollbar flex-nowrap">
-                                {MONTHS_DATA.map((month, idx) => (
-                                    <button
-                                        key={`${month.name}-${month.year}-${idx}`}
-                                        onClick={() =>
-                                            setCurrentMonthIndex(idx)
-                                        }
-                                        title={`${month.name} ${month.year}`}
-                                        className={`h-2.5 rounded-full transition-all duration-300 shrink-0 ${
-                                            idx === currentMonthIndex
-                                                ? "w-6 bg-emerald-400"
-                                                : "w-2.5 bg-slate-600 hover:bg-slate-400"
-                                        }`}
-                                    />
-                                ))}
-                            </div>
+        {/* Previous Month Arrow Button */}
+        <button
+            onClick={handlePrev}
+            disabled={currentMonthIndex === 0}
+            className={`flex items-center justify-center p-2 rounded-full border transition-all shrink-0 ${
+                currentMonthIndex === 0
+                    ? "border-slate-800 text-slate-600 cursor-not-allowed"
+                    : "border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-emerald-400"
+            }`}
+            aria-label="Previous Month"
+        >
+            <svg
+                className="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+            >
+                <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2.5"
+                    d="M15 19l-7-7 7-7"
+                />
+            </svg>
+        </button>
 
-                            {/* Next Arrow Button */}
-                            <button
-                                onClick={handleNext}
-                                disabled={
-                                    currentMonthIndex === MONTHS_DATA.length - 1
-                                }
-                                className={`flex items-center justify-center p-2 rounded-full border transition-all shrink-0 ${
-                                    currentMonthIndex === MONTHS_DATA.length - 1
-                                        ? "border-slate-800 text-slate-600 cursor-not-allowed"
-                                        : "border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-emerald-400"
-                                }`}
-                                aria-label="Next Month"
-                            >
-                                <svg
-                                    className="w-5 h-5"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    viewBox="0 0 24 24"
-                                >
-                                    <path
-                                        strokeLinecap="round"
-                                        strokeLinejoin="round"
-                                        strokeWidth="2.5"
-                                        d="M9 5l7 7-7 7"
-                                    />
-                                </svg>
-                            </button>
-                        </div>
+        {/* Pagination Dots - Only for the selected year */}
+        <div className="flex items-center gap-2.5 max-w-[145px] xs:max-w-[200px] sm:max-w-md overflow-x-auto py-1 px-2 no-scrollbar flex-nowrap">
+            {yearMonths.map((month, idx) => (
+                <button
+                    key={`${month.name}-${month.year}`}
+                    onClick={() => handleSelectMonth(idx)}
+                    title={`${month.name} ${month.year}`}
+                    className={`h-2.5 rounded-full transition-all duration-300 shrink-0 ${
+                        idx === currentMonthIndex
+                            ? "w-6 bg-emerald-400"
+                            : "w-2.5 bg-slate-600 hover:bg-slate-400"
+                    }`}
+                />
+            ))}
+        </div>
 
-                        {/* Contextual indicator label right below the dots */}
-                        <span className="text-xs tracking-wider font-semibold uppercase text-slate-500 select-none">
-                            {activeMonth.name} {activeMonth.year}
-                        </span>
-                    </div>
+        {/* Next Month Arrow Button */}
+        <button
+            onClick={handleNext}
+            disabled={currentMonthIndex === yearMonths.length - 1}
+            className={`flex items-center justify-center p-2 rounded-full border transition-all shrink-0 ${
+                currentMonthIndex === yearMonths.length - 1
+                    ? "border-slate-800 text-slate-600 cursor-not-allowed"
+                    : "border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-emerald-400"
+            }`}
+            aria-label="Next Month"
+        >
+            <svg
+                className="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+            >
+                <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2.5"
+                    d="M9 5l7 7-7 7"
+                />
+            </svg>
+        </button>
+
+        {/* Separate Next Year Arrow (only shown when viewing 2026) */}
+        {nextYear && (
+            <button
+                onClick={handleNextYear}
+                className="flex items-center gap-1 px-2.5 py-2 rounded-full border border-slate-700 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-all shrink-0"
+                aria-label={`View ${nextYear} updates`}
+            >
+                <span>{nextYear}</span>
+                <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2.5"
+                        d="M13 5l7 7-7 7M5 5l7 7-7 7"
+                    />
+                </svg>
+            </button>
+        )}
+    </div>
+
+    {/* Contextual indicator label right below the dots */}
+    <span className="text-xs tracking-wider font-semibold uppercase text-slate-500 select-none">
+        {activeMonth.name} {activeMonth.year}
+    </span>
+</div>
                 </main>
             </div>
 

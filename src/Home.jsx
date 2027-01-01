@@ -209,7 +209,7 @@ export default function Home() {
           </h2>
           <div className="text-base font-light text-slate-300 leading-relaxed">
             <p>
-     AgraBhi is a project created by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide uncertain data, AgraBhi uses probes on rovers to provide detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
+     AgraBhi is a project created by Nathan Sharma and Landon Morrison that helps farmers make informed crop-management decisions throughout the growing season. Before planting, instead of relying on contactless sensors or sparsely scattered probes that provide unreliale or low resolution data at seed depth, AgraBhi uses probes on rovers to provide detailed soil moisture and temperature predictions across the field. During the growing season, AgraBhi analyzes crops (currently limited to cotton) for boll counts and disease.
      </p>
     
 
