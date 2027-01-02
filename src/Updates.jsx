@@ -3329,7 +3329,19 @@ How this applies to the rover: Instead of turning continuously, the arm will rot
         name: "January",
         year: "2027",
         content: (
-            <div className="text-slate-500 italic pt-1">No updates yet.</div>
+            <div className="text-slate-500 pt-1">
+<div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar">
+
+  <p className="text-slate-400 leading-relaxed">
+                    
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3 mb-[2px]"></span>
+                January 2nd, 2027: We confirmed the Bravo chassis will be able to reliably drive on the field but will need to shorten the beams and design a narrower plate for the in-season rover.
+                </p>
+                </div>
+
+
+
+            </div>
         ),
     },
     {
